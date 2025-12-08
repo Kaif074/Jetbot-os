@@ -58,8 +58,8 @@ const int ENB = D6;  // GPIO12 - Right Motor Speed (0-255)
 // ============================================================================
 
 // WiFi Configuration - CHANGE THESE!
-const char* SSID = "your_ssid";           // Change to your WiFi SSID
-const char* PASSWORD = "your_password";   // Change to your WiFi password
+const char* SSID = "Shruthi";           // Change to your WiFi SSID
+const char* PASSWORD = "password";   // Change to your WiFi password
 const char* HOSTNAME = "jetbot-esp12e";   // mDNS hostname
 
 // Server Configuration
